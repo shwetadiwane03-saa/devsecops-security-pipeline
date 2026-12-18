@@ -38,7 +38,6 @@ jobs:
 
       - name: Build Docker Image
         run: docker build -t devsecops-soc:ci .
-
       - name: Trivy Container Scan
         uses: aquasecurity/trivy-action@master
         with:
